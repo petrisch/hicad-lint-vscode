@@ -19,7 +19,7 @@
       "properties": {
         "hicadLint.tsLibPath": {
           "type": "string",
-          "default": "C:/Users/patrick.joerg/repo/tree-sitter-hicad/build/hicad.dll",
+          "default": "../tree-sitter-hicad/build/hicad.dll",
           "description": "The path to the library you get from tree-sitter-hicad"
         }
       }
