@@ -2,6 +2,7 @@
   "name": "hicad-lint-vscode",
   "displayName": "hicad-lint-vscode",
   "description": "VSCode extension for hicad-lint",
+  "repository": "https://github.com/petrisch/hicad-lint-vscode",
   "version": "0.0.1",
   "engines": {
     "vscode": "^1.125.0"
@@ -12,18 +13,17 @@
   "activationEvents": [],
   "main": "./out/extension.js",
   "contributes": {
-  "configuration": {
-    "type": "object",
-    "title": "HiCAD Linter",
-    "properties": {
-      "hicadLint.tsLibPath": {
-        "type": "string",
-        "default": "C:/Users/patrick.joerg/repo/tree-sitter-hicad/build/hicad.dll",
-        "description": "The path to the library you get from tree-sitter-hicad"
+    "configuration": {
+      "type": "object",
+      "title": "HiCAD Linter",
+      "properties": {
+        "hicadLint.tsLibPath": {
+          "type": "string",
+          "default": "C:/Users/patrick.joerg/repo/tree-sitter-hicad/build/hicad.dll",
+          "description": "The path to the library you get from tree-sitter-hicad"
+        }
       }
-    }
     },
-
     "commands": [
       {
         "command": "hicad-lint-vscode.lintHiCADMacro",
