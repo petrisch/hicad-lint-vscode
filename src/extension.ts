@@ -3,7 +3,7 @@ import * as vscode from 'vscode';
 export function activate(context: vscode.ExtensionContext) {
 	console.log('Extension hicad-lint started.');
 
-	const disposable = vscode.commands.registerCommand('hicad-lint-vscode.helloWorld', () => {
+	const disposable = vscode.commands.registerCommand('hicad-lint-vscode.lintHiCADMacro', () => {
 	
 		
 		let doc: vscode.TextDocument | undefined = vscode.window.activeTextEditor?.document;

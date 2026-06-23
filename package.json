@@ -14,8 +14,8 @@
   "contributes": {
     "commands": [
       {
-        "command": "hicad-lint-vscode.helloWorld",
-        "title": "Hello World"
+        "command": "hicad-lint-vscode.lintHiCADMacro",
+        "title": "Lint HiCAD Macro"
       }
     ]
   },
