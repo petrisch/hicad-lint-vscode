@@ -18,7 +18,7 @@ export function activate(context: vscode.ExtensionContext) {
 		if (doc !== undefined) {
 			runLinter(doc, tsLibPath);
 		} else {
-			vscode.window.showInformationMessage('No document');
+			vscode.window.showInformationMessage('No document found when trying to register command for hicad-lint');
 		}
 	});
 	context.subscriptions.push(disposable);
@@ -31,9 +31,9 @@ export function activate(context: vscode.ExtensionContext) {
 }
 
 function runLinter(document: vscode.TextDocument, tsLibPath: string) {
-	vscode.window.showInformationMessage(document.languageId);
+	
 	if (document.languageId === 'hicad') {
-		vscode.window.showInformationMessage('Yes this is a hicad macro');
+		vscode.window.showInformationMessage('Hicad macro file detected');
 		const proc = spawn(
 			// hicad-lint is expected to be in PATH,
 			"hicad-lint",
@@ -61,8 +61,6 @@ function runLinter(document: vscode.TextDocument, tsLibPath: string) {
 			const diagnostics: vscode.Diagnostic[] = [];
 
 			const lines = output.split("\n");
-
-
 			for (const rawLine of lines) {
 				const line = rawLine
 					.replace(/\x1b\[[0-9;]*m/g, "") // remove ANSI colors
