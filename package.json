@@ -12,6 +12,18 @@
   "activationEvents": [],
   "main": "./out/extension.js",
   "contributes": {
+  "configuration": {
+    "type": "object",
+    "title": "HiCAD Linter",
+    "properties": {
+      "hicadLint.tsLibPath": {
+        "type": "string",
+        "default": "C:/Users/patrick.joerg/repo/tree-sitter-hicad/build/hicad.dll",
+        "description": "The path to the library you get from tree-sitter-hicad"
+      }
+    }
+    },
+
     "commands": [
       {
         "command": "hicad-lint-vscode.lintHiCADMacro",
